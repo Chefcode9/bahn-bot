@@ -1,0 +1,11 @@
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Kein Token in Git!
+# config.json wird committed, aber Token muss leer bleiben

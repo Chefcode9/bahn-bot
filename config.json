@@ -1,0 +1,62 @@
+{
+  "telegram_token": "",
+  "chat_ids": [
+    "1244606971",
+    "471789196"
+  ],
+  "routes": [
+    {
+      "id": "83e75cc4",
+      "from_id": "8000092",
+      "from_name": "Elmshorn",
+      "to_id": "895829",
+      "to_name": "Rödingsmarkt (U), Hamburg"
+    },
+    {
+      "id": "6c384be7",
+      "from_id": "895829",
+      "from_name": "Rödingsmarkt (U), Hamburg",
+      "to_id": "8000092",
+      "to_name": "Elmshorn"
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "lutzhorn_morgens",
+      "name": "Morgens von Lutzhorn",
+      "to_id": "895829",
+      "to_name": "Rödingsmarkt (U), Hamburg",
+      "origins": [
+        {
+          "station_id": "8000092",
+          "station_name": "Elmshorn",
+          "drive_minutes": 10
+        },
+        {
+          "station_id": "8004819",
+          "station_name": "Pinneberg",
+          "drive_minutes": 20
+        }
+      ]
+    }
+  ],
+  "schedules": [
+    {
+      "id": "comp_morning",
+      "type": "comparison",
+      "comparison_id": "lutzhorn_morgens",
+      "time": "06:00",
+      "days": "mon-fri",
+      "enabled": true
+    },
+    {
+      "id": "4093cb18",
+      "type": "route",
+      "route_id": "6c384be7",
+      "time": "15:15",
+      "days": "mon-fri",
+      "enabled": true
+    }
+  ],
+  "delay_threshold_minutes": 5
+}
